@@ -26,19 +26,9 @@ Only if your work includes sending instructions on accessing various WooCommerce
 ### `wn YOUR_QUERY`
 
 * By default, the keyword is set to `wn` for stock configuration options
-* Eg: If you want to search for the configuration path for `Hold Stock`, launch alfred and type `wn hold stock`:
-    ![https://d.pr/i/1Loer6+](https://d.pr/i/1Loer6+)
-* Output would be: `WooCommerce > Settings > Products > Inventory > Hold stock (minutes) > Define - Hold Stock in minutes`
-
-### `wnb YOUR_QUERY`
-
-* Same as `wn`. Only difference is that the output would be bold (markdown)
-* Eg: The same query above, using `wnb` results in: `**WooCommerce > Settings > Products > Inventory > Hold stock (minutes) > Define - Hold Stock in minutes**`
-
-### `wns YOUR_QUERY`
-
-* Same as `wn`. Output is bold (HTML).
-* Eg: The same query above, using `wns` results in: `<strong>WooCommerce > Settings > Products > Inventory > Hold stock (minutes) > Define - Hold Stock in minutes**</strong>`
+* After typing the query, Alfred prompts for an output style: **Plain**, **Strong** (HTML `<strong>`), or **Bold** (Markdown `**`)
+* Eg: If you want to search for the configuration path for `Hold Stock`, launch alfred and type `wn hold stock`, then pick a style
+* Plain output: `WooCommerce > Settings > Products > Inventory > Hold stock (minutes) > Define - Hold Stock in minutes`
 
 ### `wnca NAME|PATH`
 
@@ -52,13 +42,12 @@ Only if your work includes sending instructions on accessing various WooCommerce
 * **This is irreversible** as there's no backup of custom table anywhere outside of your device
 * Please also note that **there is no warning** prior to removing a custom item
 
-### Is there a way to add `WP Admin` prefix to the navigation path?
 
-Use `wpn YOUR_QUERY` instead of `wn YOUR_QUERY` and the results would include `WP Admin >` appended to the start. You can also use `wpnb YOUR_QUERY` and `wpns YOUR_QUERY` to obtain the results in bold format as Markdown or HTML respectively
+### What about the new WooCommerce Navigation?
+Use `wnn YOUR_QUERY` instead of `wn YOUR_QUERY` and the results would be in the new WooCommerce Navigation format. The same Plain / Strong / Bold style picker is shown after the query.
 
-
-### What about the [upcoming changes in WooCommerce navigation](https://developer.woocommerce.com/2021/01/15/call-to-action-create-access-for-your-extension-in-the-new-woocommerce-navigation/)?
-Use `wnn YOUR_QUERY` instead of `wn YOUR_QUERY` and the results would be in the new WooCommerce Navigation format. You can also use `wnnb YOUR_QUERY` and `wnns YOUR_QUERY` to obtain the results in bold format as Markdown or HTML respectively
+### What about WPCOM eCommerce sites?
+Use `wne YOUR_QUERY` to search navigation paths specific to WPCOM eCommerce sites. The same Plain / Strong / Bold style picker is shown after the query.
 
 
 ## How to update?
@@ -75,9 +64,15 @@ Use `wnn YOUR_QUERY` instead of `wn YOUR_QUERY` and the results would be in the 
 
 ### Changelog
 
+#### 1.4.0
+
+* Consolidated style variants (`wnb`, `wns`, `wnnb`, `wnns`) into a single style picker shown after `wn` / `wnn`
+* Added `wne` for WPCOM eCommerce navigation paths
+* Removed the `WP Admin` prefix variants (`wpn`, `wpnb`, `wpns`) and the corresponding `wp-admin-stock.db`
+
 #### 1.3.0
 
-* Added support for new [WooCommerce Navigation](https://developer.woocommerce.com/2021/01/15/call-to-action-create-access-for-your-extension-in-the-new-woocommerce-navigation/).
+* Added support for the new WooCommerce Navigation.
 
 #### 1.2
 
